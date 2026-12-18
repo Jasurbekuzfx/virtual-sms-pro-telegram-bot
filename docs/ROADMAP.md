@@ -1,6 +1,6 @@
 # VIRTUAL SMS PRO — Environment Audit & Implementation Roadmap
 
-_Prepared 2026-12-18. Status: Phase 0 (audit + plan) complete; no application code yet._
+_Prepared 2026-12-18. Status: Phases 0–2 complete (audit, skeleton, database layer)._
 
 ---
 
@@ -230,8 +230,8 @@ Secrets only in env (`.env` never committed; `.env.example` provided) · provide
 | # | Phase | Done when |
 |---|---|---|
 | 0 | Audit & roadmap | ✅ This document |
-| 1 | Skeleton: pyproject, config, logging, Docker/Compose, CI-ready test harness | `pytest` green, `docker compose config` valid |
-| 2 | DB models + Alembic migration + seed (countries/services from provider sync, not hardcoded) | Migration up/down on real PG |
+| 1 | Skeleton: pyproject, config, logging, Docker/Compose, CI-ready test harness | ✅ `pytest` green, `docker compose config` valid |
+| 2 | DB models + Alembic migration + seed (countries/services from provider sync, not hardcoded) | ✅ Migration up/down on real PG; no model/migration drift |
 | 3 | Provider layer: interface, mock, 5SIM, OnlineSim, registry, selector | Adapter tests pass against fixtures; live smoke test once hosts are allowed and keys are provided |
 | 4 | Wallet + pricing + orders services, state machine, idempotency | Wallet/concurrency/duplicate tests pass |
 | 5 | Telegram bot (3 languages, all menu items functional) | Handler tests pass; manual run with the mock provider |
